@@ -1,0 +1,28 @@
+{
+  "title": "Affine homogeneous spaces: analytic aspects",
+  "description": "<p>Preprint (66 pages, PDF and LaTeX source) with two Python programs and their reference outputs. This is the third paper in a series on affine homogeneous spaces.</p><p>We study the von Neumann algebras of affine homogeneous spaces of compact quantum groups. We prove that the center-valued trace of a compact quantum group of Kac type preserves polynomials. For the free orthogonal and unitary groups in dimension at least 3, every nonconstant embedded homogeneous space has spectral gap in the ambient algebra. We deduce fullness results for free rectangular orbits, compute the central reduction of mixed orbits and describe the information retained by absolute values.</p><p>We also study projected frames, prove a stability bound of optimal order for the free sphere relations with at least 3 generators, construct matrix models from 2 spectral arcs of Arnold's cat and determine the stabilizer quotients of twisted rectangles.</p><p>For example, the real free rank-one rectangles of sizes 66 x 146 and 98 x 98 give isomorphic factors. Keeping track of a single subalgebra constructed from the absolute values of the coordinates recovers both side lengths up to interchange.</p>",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Banica, Teodor",
+      "affiliation": "CY Cergy Paris Universit\u00e9",
+      "orcid": "0000-0003-4680-0364"
+    },
+    {
+      "name": "ChatGPT 6.3"
+    }
+  ],
+  "keywords": [
+    "affine homogeneous spaces",
+    "compact quantum groups",
+    "von Neumann algebras",
+    "central decomposition",
+    "spectral gap",
+    "full factors",
+    "free probability",
+    "free spheres",
+    "operator Paulsen problem",
+    "matrix models"
+  ]
+}
